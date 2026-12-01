@@ -38,6 +38,15 @@
 
 阶段一我理解了 Fork 和 Clone 的区别，这次真正用上了：Fork 别人的仓库到自己账号，clone 到本地改完推上去，再发 PR 请求对方合并。这次把感想放进考核仓库的 git-idea 文件夹、提 PR，就是完整走了一遍这个协作流程。以前觉得 PR 是高手才用的东西，自己走一遍发现其实就是"我改好了，请 review 一下"这么回事。
 
+### 五、对 commit message 规范的理解
+
+看到学长在 review 里提到可以优化 commit message 和 PR 命名，我又去看了他给的 Conventional Commits 规范，才发现自己之前写的 `add stage2 notes` 太随意了。好的 commit message 应该让人一眼看出这次改动的**类型和内容**，于是我把后来的提交改成了这样的格式：
+
+- `feat(web): 添加静态主页及阶段三笔记` —— feat 表示新功能，括号里是范围
+- `refactor: 按考核阶段整理仓库目录结构` —— refactor 表示重构，不改变功能
+
+对照规范，常见类型还有 `fix`（修复）、`docs`（文档）、`chore`（杂务）等。PR 标题也同理，应该简洁说明改了什么。我现在理解 commit message 不只是"给这次提交起个名"，更是写给以后看历史的人（包括自己）看的——规范的记录让整个项目的演进过程清晰可查。这一点是这次 review 带给我的额外收获。
+
 ## 参考资料
 
 1. [廖雪峰的 Git 教程](https://www.liaoxuefeng.com/wiki/896043488029600)
